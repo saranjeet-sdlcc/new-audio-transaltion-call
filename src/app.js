@@ -44,7 +44,7 @@ app.get("/health-check", (req, res) => {
 
   const healthcheck = {
     service: "Translation Audio Call Service !",
-    message: "Translation Audio Call server is Healthy ✅",
+    message: "Translation Audio Call server is Healthy... ✅",
     branchName: "seperate main*",
 
     timestamp: new Date().toLocaleString(),
